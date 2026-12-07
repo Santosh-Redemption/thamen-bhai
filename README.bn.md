@@ -14,7 +14,7 @@
 [![TypeScript](https://img.shields.io/badge/types-TypeScript-3178c6.svg)](https://www.typescriptlang.org/)
 [![MIT license](https://img.shields.io/npm/l/thamen-bhai.svg)](LICENSE)
 
-[দ্রুত শুরু](#quick-start) · [অ্যাপে যুক্ত করুন](#wiring) · [AI স্তর](#ai-layer) · [False positive জানান](https://github.com/ABDULLAH-SWR/thamen-bhai/issues/new?template=false_positive.yml) · [শব্দ যোগের অনুরোধ](https://github.com/ABDULLAH-SWR/thamen-bhai/issues/new?template=lexicon_request.yml)
+[ডেমো](#demo) · [দ্রুত শুরু](#quick-start) · [অ্যাপে যুক্ত করুন](#wiring) · [AI স্তর](#ai-layer) · [False positive জানান](https://github.com/ABDULLAH-SWR/thamen-bhai/issues/new?template=false_positive.yml) · [শব্দ যোগের অনুরোধ](https://github.com/ABDULLAH-SWR/thamen-bhai/issues/new?template=lexicon_request.yml)
 
 </div>
 
@@ -27,6 +27,7 @@ thamen-bhai (থামেন ভাই) চ্যাট মেসেজ, কম�
 <details>
 <summary><strong>সূচিপত্র</strong></summary>
 
+- [ডেমো](#demo)
 - [দ্রুত শুরু](#quick-start)
 - [এক নজরে গঠন](#architecture)
 - [কেন thamen-bhai?](#why)
@@ -43,6 +44,16 @@ thamen-bhai (থামেন ভাই) চ্যাট মেসেজ, কম�
 - [লাইসেন্স](#license)
 
 </details>
+
+<a id="demo"></a>
+
+## ডেমো
+
+https://github.com/user-attachments/assets/13a22481-0de2-45a1-b6f9-dd4307cdee94
+
+<p align="center"><em>একটি মিশ্র ভাষার বাক্যে বাংলা, বাংলিশ, হিংলিশ ও ইংরেজির প্রতিটি Match <code>clean()</code> ঢেকে দেয়।</em></p>
+
+<p align="right">(<a href="#readme-top">ওপরে ফিরুন</a>)</p>
 
 <a id="quick-start"></a>
 

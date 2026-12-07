@@ -28,3 +28,10 @@ Thumbs.db
 
 # Local AI tool state
 .claude/settings.local.json
+
+# Brag / HyperFrames video pipeline (local working files and renders)
+brag-output/
+
+# Claude Code & local agent skills
+.claude/
+skills-lock.json

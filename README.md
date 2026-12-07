@@ -14,7 +14,7 @@ English | [বাংলা](README.bn.md)
 [![TypeScript](https://img.shields.io/badge/types-TypeScript-3178c6.svg)](https://www.typescriptlang.org/)
 [![MIT license](https://img.shields.io/npm/l/thamen-bhai.svg)](LICENSE)
 
-[Quick Start](#quick-start) · [Wire Into Your App](#wiring-it-into-your-project) · [AI Layer](#ai-layer-thamen-bhaiai) · [Report False Positive](https://github.com/ABDULLAH-SWR/thamen-bhai/issues/new?template=false_positive.yml) · [Request Word](https://github.com/ABDULLAH-SWR/thamen-bhai/issues/new?template=lexicon_request.yml)
+[Demo](#demo) · [Quick Start](#quick-start) · [Wire Into Your App](#wiring-it-into-your-project) · [AI Layer](#ai-layer-thamen-bhaiai) · [Report False Positive](https://github.com/ABDULLAH-SWR/thamen-bhai/issues/new?template=false_positive.yml) · [Request Word](https://github.com/ABDULLAH-SWR/thamen-bhai/issues/new?template=lexicon_request.yml)
 
 </div>
 
@@ -27,6 +27,7 @@ An optional second layer, [`thamen-bhai/ai`](#ai-layer-thamen-bhaiai), asks an L
 <details>
 <summary><strong>Table of Contents</strong></summary>
 
+- [Demo](#demo)
 - [Quick start](#quick-start)
 - [Architecture at a glance](#architecture-at-a-glance)
 - [Why thamen-bhai?](#why-thamen-bhai)
@@ -43,6 +44,14 @@ An optional second layer, [`thamen-bhai/ai`](#ai-layer-thamen-bhaiai), asks an L
 - [License](#license)
 
 </details>
+
+## Demo
+
+https://github.com/user-attachments/assets/13a22481-0de2-45a1-b6f9-dd4307cdee94
+
+<p align="center"><em>One code-switched sentence in, and <code>clean()</code> masks every Match in Bangla, Banglish, Hinglish and English.</em></p>
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## Quick start
 
